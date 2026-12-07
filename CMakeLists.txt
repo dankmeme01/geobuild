@@ -6,7 +6,7 @@ set(CMAKE_CXX_VISIBILITY_PRESET hidden)
 set(_vars_file "${CMAKE_CURRENT_BINARY_DIR}/_geobuild_vars.txt")
 set(_user_script_file "${CMAKE_SOURCE_DIR}/geobuild.py")
 
-find_package(Python3 REQUIRED)
+find_package(Python3 3.12 REQUIRED)
 
 # trick to reconfigure when user script changes
 if (EXISTS ${_user_script_file})
